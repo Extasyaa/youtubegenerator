@@ -1,0 +1,24 @@
+# Xcode / Swift
+DerivedData/
+*.xcworkspace/
+xcuserdata/
+*.xcarchive
+.build/
+build/
+.DS_Store
+# CocoaPods (на будущее)
+Pods/
+# Медиа не коммитим
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.heic
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+# Выходные каталоги
+output/
+releases/
